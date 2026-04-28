@@ -1,0 +1,6 @@
+@JurnalModul9_103082400034_HostAddress = http://localhost:5114
+
+GET {{JurnalModul9_103082400034_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
